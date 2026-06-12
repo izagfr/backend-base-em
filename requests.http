@@ -1,0 +1,58 @@
+### raiz
+GET http://localhost:3000/
+
+
+### api
+GET http://localhost:3000/api
+
+
+### health
+GET http://localhost:3000/api/health
+
+
+### listar
+GET http://localhost:3000/api/leituras?page=1&limit=5
+
+
+### filtro estação
+GET http://localhost:3000/api/leituras?station_id=EM-ARACATUBA-01&page=1&limit=10
+
+
+### filtro data
+GET http://localhost:3000/api/leituras?data_inicio=2026-01-01&data_fim=2026-01-03
+
+
+### buscar id
+GET http://localhost:3000/api/leituras/1
+
+
+### criar
+POST http://localhost:3000/api/leituras
+Content-Type: application/json
+
+{
+"station_id":"EM-TESTE-01",
+"timestamp":"2026-06-01T08:00:00-03:00",
+"temperature_c":26.7,
+"humidity_pct":72.4
+}
+
+
+### atualizar
+PUT http://localhost:3000/api/leituras/1
+Content-Type: application/json
+
+{
+"station_id":"EM-TESTE-01",
+"timestamp":"2026-06-01T09:00:00-03:00",
+"temperature_c":30,
+"humidity_pct":70
+}
+
+
+### deletar
+DELETE http://localhost:3000/api/leituras/1
+
+
+### limpar tudo
+DELETE http://localhost:3000/api/leituras
